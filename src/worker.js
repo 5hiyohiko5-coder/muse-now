@@ -481,7 +481,7 @@ const HTML = `<!doctype html>
 </main>
 <script>
 const $ = (id) => document.getElementById(id);
-const roomMatch = location.pathname.match(/^\/r\/([A-Za-z0-9_-]+)$/);
+const roomMatch = location.pathname.match(/^\\/r\\/([A-Za-z0-9_-]+)$/);
 let state = null;
 let pollTimer = null;
 
