@@ -411,7 +411,7 @@ const HTML = `<!doctype html>
   <p class="muted">名前は出ません。みんなの文章が、最後に一斉に開きます。</p>
   <h1>匿名一斉公開</h1>
 
-  <section id="home" class="hidden">
+  <section id="home">
     <div class="card">
       <h2>部屋を作る（主催者）</h2>
       <p class="lead">部屋のリンクを知っている人だけが参加できます。文章は公開されるまで、主催者にも表示されません。部屋は作成から24時間後に自動削除されます。</p>
@@ -537,6 +537,7 @@ if (!roomMatch) {
   });
 } else {
   const roomId = roomMatch[1];
+  $("home").classList.add("hidden");
   $("room").classList.remove("hidden");
   const shareUrl = location.origin + "/r/" + roomId;
   $("shareLink").textContent = shareUrl;
